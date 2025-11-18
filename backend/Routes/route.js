@@ -42,4 +42,8 @@ router.post('/updatePassword/:token', updatePassword);
 router.get('/mainfeed', mainFeed);
 router.post('/userProfile', searchProfile);
 
+router.get('/', (req,res) => {
+    res.send('server is running');
+})
+
 module.exports = router;
